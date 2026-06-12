@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --color-cyan-glow: #0284c7; /* darker sky blue */
+  --color-blue-glow: #0250c5;
+  --color-dark-navy: #f8fafc; /* light slate */
+  --color-panel-dark: #ffffff; /* pure white */
+}
+
+/* Custom CSS variables for gradients and special glassmorphism */
+:root {
+  --glass-bg: rgba(255, 255, 255, 0.85);
+  --glass-border: rgba(14, 165, 233, 0.15);
+  --glass-border-hover: rgba(14, 165, 233, 0.38);
+}
+
+body {
+  background-color: #f8fafc; /* slate-50 */
+  background-image: 
+    radial-gradient(at 0% 0%, rgba(14, 165, 233, 0.15) 0px, transparent 50%),
+    radial-gradient(at 50% 0%, rgba(6, 182, 212, 0.12) 0px, transparent 50%),
+    radial-gradient(at 100% 0%, rgba(99, 102, 241, 0.15) 0px, transparent 50%);
+  background-attachment: fixed;
+  color: #0f172a; /* slate-900 */
+  overflow-x: hidden;
+}
+
+/* Custom Utilities */
+.glass-morphic {
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--glass-border);
+  box-shadow: 0 8px 32px 0 rgba(15, 23, 42, 0.06), 0 1px 2px 0 rgba(15, 23, 42, 0.04);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.glass-morphic-hover:hover {
+  border-color: var(--glass-border-hover);
+  box-shadow: 0 10px 40px 0 rgba(14, 165, 233, 0.12);
+}
+
+.neon-border-cyan {
+  border: 1px solid rgba(14, 165, 233, 0.45);
+  box-shadow: 0 0 15px rgba(14, 165, 233, 0.15);
+}
+
+.neon-shadow-cyan {
+  box-shadow: 0 0 20px rgba(14, 165, 233, 0.15);
+}
+
+.neon-shadow-blue {
+  box-shadow: 0 0 20px rgba(2, 80, 197, 0.12);
+}
+
+.neon-text-cyan {
+  text-shadow: 0 0 8px rgba(14, 165, 233, 0.3);
+}
+
+/* Excel Mockup Grid lines */
+.excel-grid {
+  background-image: 
+    linear-gradient(to right, rgba(14, 165, 233, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(14, 165, 233, 0.08) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+
